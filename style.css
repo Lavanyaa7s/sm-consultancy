@@ -409,13 +409,6 @@ nav a.on { color: var(--accent); font-weight: 600; }
 .svc-card.is-accent .ic { background: var(--navy); color: #fff; }
 .svc-card.is-accent .num, .svc-card.is-accent .svc-tag { color: #ffe4d0; }
 .svc-card.is-accent p { color: #fff3ea; }
-.svc-card.has-img { background-size: cover; background-position: center; }
-.svc-card.has-img::before {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(10, 37, 64, 0.25) 0%, rgba(10, 37, 64, 0.92) 70%);
-}
-.svc-card.has-img > * { position: relative; }
-.svc-card.has-img .num { position: absolute; background: rgba(10,37,64,0.7); padding: 2px 8px; border-radius: 6px; color: #fff; }
 
 /* ── 8. PARTNER / WHO WE ARE ── */
 .partner-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }

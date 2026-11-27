@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { threshold: 0.25 }
       );
 
-      const statsSection = document.querySelector('.sec-stats-bar');
+      const statsSection = counterElements[0].closest('section');
       if (statsSection) {
         counterObserver.observe(statsSection);
       }
@@ -172,7 +172,9 @@ Sent via smconsultancy.info`;
         const targetEl = document.querySelector(targetId);
         if (targetEl) {
           e.preventDefault();
-          const headerOffset = 82;
+          const headerEl = document.querySelector('header');
+          const jumpBar = document.querySelector('.service-jump-bar');
+          const headerOffset = (headerEl ? headerEl.getBoundingClientRect().bottom : 82) + (jumpBar ? jumpBar.offsetHeight + 12 : 12);
           const elementPosition = targetEl.getBoundingClientRect().top;
           const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 
@@ -225,8 +227,16 @@ Sent via smconsultancy.info`;
         // Swap Main Content
         main.innerHTML = newMain.innerHTML;
 
-        // Scroll to top instantly
+        // Scroll to top, or to the #section the link points at
         window.scrollTo(0, 0);
+        const hash = new URL(url, window.location.href).hash;
+        const hashTarget = hash ? document.querySelector(hash) : null;
+        if (hashTarget) {
+          const headerEl = document.querySelector('header');
+          const jumpBar = document.querySelector('.service-jump-bar');
+          const offset = (headerEl ? headerEl.offsetHeight + 8 : 82) + (jumpBar ? jumpBar.offsetHeight + 12 : 12);
+          window.scrollTo({ top: hashTarget.getBoundingClientRect().top + window.pageYOffset - offset, behavior: 'auto' });
+        }
 
         // Update URL
         if (push) {

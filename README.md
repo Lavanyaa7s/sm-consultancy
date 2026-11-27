@@ -6,22 +6,22 @@ Welcome to your official website source code and deployment package. This guide 
 
 ## 1. Project Overview & File Structure
 
-This website is built with clean, standards-compliant **HTML5, CSS3 (Custom Luxury Design Tokens), and Vanilla JavaScript**. It requires no Node.js build step or complex server management—making it blazing fast, secure, and cost-free to host.
+This website is built with clean, standards-compliant **HTML5, CSS3 (custom design tokens), and Vanilla JavaScript**. It requires no Node.js build step or complex server management—making it blazing fast, secure, and cost-free to host.
 
 ```
 sm-consultancy/
-├── index.html          # Homepage (Hero, About preview, 4 Practice Cards, Promo, Matrix, Stats, Testimonial, Trust bar)
+├── index.html          # Homepage (Hero, At a glance stats, 6 Services, Trusted Partner, Who We Serve + Review, CTA with offices)
 ├── about.html          # About Us (Company Story, 4 Core Values, Full Stats, Testimonial)
 ├── services.html       # Our Services (Jump Navigation, 5 Service Showcases, 4-Step Process)
 ├── industries.html     # Case Study / Who We Serve (Interactive Client Segment Cards)
 ├── faq.html            # FAQ (Single-open Smart Accordion)
 ├── contact.html        # Contact Us (Executive Form, Direct Cards, Office Hours, Google Maps)
-├── style.css           # Master Stylesheet (Corporate Navy #0b2a5b, White, Gold #c9a227)
-├── script.js           # Interactive Features (Counters, Scroll Reveal, Sticky Blur, FAQ Accordion)
+├── style.css           # Master Stylesheet (Navy #0a2540, White, Brand Orange #f47920)
+├── script.js           # Interactive Features (Counters, Scroll Reveal, Sticky Header, FAQ Accordion, Page Transitions)
 ├── vercel.json         # Vercel Configuration (Clean URLs without .html, Security Headers)
 ├── sitemap.xml         # Search Engine Sitemap for SEO
 ├── robots.txt          # Search Engine Crawler Directives
-└── HANDOVER.md         # This Documentation Guide
+└── README.md           # This Documentation Guide
 ```
 
 ---
@@ -113,7 +113,7 @@ All contact information is clearly organized across the HTML files:
 - **Phone / WhatsApp Number:** Search for `011-2926 2577` or `601129262577` to update.
 - **Email Address:** Search for `loogini@smconsultancy.info` to update.
 - **Office Address:** Search for `261-1, Jalan Satu Krubong` to update.
-- **Colors:** Located at the top of `style.css` under `:root` (`--navy: #0b2a5b;`, `--gold: #c9a227;`).
+- **Colors:** Located at the top of `style.css` under `:root` (`--navy: #0a2540;`, `--accent: #f47920;`).
 
 ---
 

@@ -22,10 +22,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── 2. Sticky Header with Scroll Effect ──
   const header = document.querySelector('header');
+  // Hide the header while scrolling down, bring it back on scroll up
+  let lastScrollY = window.scrollY;
   const handleScroll = () => {
-    if (header) {
-      header.classList.toggle('scrolled', window.scrollY > 20);
+    if (!header) return;
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 20);
+    const menuOpen = document.body.classList.contains('open');
+    if (y > 160 && y > lastScrollY + 4 && !menuOpen) {
+      document.body.classList.add('nav-hidden');
+    } else if (y < lastScrollY - 4 || y <= 160) {
+      document.body.classList.remove('nav-hidden');
     }
+    if (Math.abs(y - lastScrollY) > 4) lastScrollY = y;
   };
   window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll();

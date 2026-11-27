@@ -214,7 +214,7 @@ header {
   margin: 0 var(--gutter) var(--gutter);
   background: #fff;
   border-radius: var(--r-lg);
-  transition: box-shadow var(--t);
+  transition: box-shadow var(--t), transform 0.35s ease;
 }
 header.scrolled { box-shadow: var(--shadow-md); }
 .bar { display: flex; align-items: center; gap: 28px; height: 72px; }
@@ -670,7 +670,7 @@ footer {
 .fsc-metric-lbl { font-size: 0.78rem; color: #a9bdd2; }
 
 /* Services page */
-.service-jump-bar { position: sticky; top: 88px; z-index: 20; margin: var(--gutter) 0 0; }
+.service-jump-bar { position: sticky; top: 88px; z-index: 20; margin: var(--gutter) 0 0; transition: top 0.35s ease; }
 .jump-pills { display: flex; gap: 8px; overflow-x: auto; padding: 8px; background: #fff; border-radius: var(--r-pill); box-shadow: var(--shadow-sm); scrollbar-width: none; }
 .jump-pills::-webkit-scrollbar { display: none; }
 .jump-pill { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: var(--r-pill); font-size: 0.86rem; font-weight: 500; white-space: nowrap; color: var(--navy); background: var(--tile); transition: background var(--t), color var(--t); }
@@ -869,4 +869,11 @@ header > .wrap {
   header > .wrap { padding-left: 14px; padding-right: 14px; }
   .topbar-right { gap: 10px; }
   .topbar-right > a { white-space: nowrap; }
+}
+
+/* ── 17. HIDE HEADER WHILE SCROLLING DOWN ── */
+body.nav-hidden header { transform: translateY(calc(-100% - 16px)); box-shadow: none; }
+body.nav-hidden .service-jump-bar { top: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  header, .service-jump-bar { transition: none; }
 }

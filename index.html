@@ -3,11 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SM Consultancy Services | Accounting, Tax &amp; Business Advisory Melaka</title>
-  <meta name="description" content="Accounting, bookkeeping, tax filing, payroll, e-Invoice and corporate advisory for businesses in Melaka and Malaysia.">
-  <meta property="og:title" content="SM Consultancy Services | Accounting, Tax &amp; Business Advisory">
-  <meta property="og:description" content="Accounting, bookkeeping, tax filing, payroll, e-Invoice and corporate advisory for businesses in Melaka and Malaysia.">
+  <title>SM Consultancy Services | Accounting, Tax &amp; Business Advisory in KL &amp; Melaka</title>
+  <meta name="description" content="Accounting, bookkeeping, tax filing, payroll, e-Invoice and business advisory for Malaysian businesses, with offices in Kuala Lumpur and Melaka.">
+  <link rel="canonical" href="https://www.smconsultancy.info/">
+  <meta property="og:site_name" content="SM Consultancy Services">
+  <meta property="og:title" content="SM Consultancy Services | Accounting, Tax &amp; Business Advisory in KL &amp; Melaka">
+  <meta property="og:description" content="Accounting, bookkeeping, tax filing, payroll, e-Invoice and business advisory for Malaysian businesses, with offices in Kuala Lumpur and Melaka.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.smconsultancy.info/">
+  <meta property="og:image" content="https://www.smconsultancy.info/assets/logo.png">
+  <meta property="og:image:width" content="2000">
+  <meta property="og:image:height" content="2000">
+  <meta property="og:locale" content="en_MY">
+  <meta name="twitter:card" content="summary">
 
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -200 875 875'%3E%3Ccircle cx='60' cy='269' r='60' fill='%23f47920'/%3E%3Crect x='154' width='120' height='462' fill='%23f47920'/%3E%3Crect x='348' y='116' width='118' height='350' fill='%23f47920'/%3E%3Crect x='558' width='115' height='462' fill='%23f47920'/%3E%3Ccircle cx='775' cy='269' r='60' fill='%23f47920'/%3E%3C/svg%3E">
@@ -24,17 +32,102 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "AccountingService",
-    "name": "SM Consultancy Services",
-    "telephone": "+601129262577",
-    "email": "loogini@smconsultancy.info",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "261-1, Jalan Satu Krubong, Taman Satu Krubong",
-      "postalCode": "75260",
-      "addressLocality": "Melaka",
-      "addressCountry": "MY"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.smconsultancy.info/#org",
+        "name": "SM Consultancy Services",
+        "url": "https://www.smconsultancy.info/",
+        "logo": "https://www.smconsultancy.info/assets/logo.png",
+        "email": "hello@smconsultancy.info",
+        "telephone": "+601129262577",
+        "slogan": "Clarity, Compliance, Confidence",
+        "department": [
+          {
+            "@id": "https://www.smconsultancy.info/#kl"
+          },
+          {
+            "@id": "https://www.smconsultancy.info/#melaka"
+          }
+        ]
+      },
+      {
+        "@type": "AccountingService",
+        "@id": "https://www.smconsultancy.info/#kl",
+        "name": "SM Consultancy Services – Kuala Lumpur",
+        "url": "https://www.smconsultancy.info/",
+        "image": "https://www.smconsultancy.info/assets/logo.png",
+        "telephone": "+601129262577",
+        "email": "hello@smconsultancy.info",
+        "priceRange": "$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "D3-42-2, RC Residences, No.1, Jalan Razak Mansion",
+          "postalCode": "57100",
+          "addressLocality": "Sungai Besi",
+          "addressRegion": "Kuala Lumpur",
+          "addressCountry": "MY"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ]
+      },
+      {
+        "@type": "AccountingService",
+        "@id": "https://www.smconsultancy.info/#melaka",
+        "name": "SM Consultancy Services – Melaka",
+        "url": "https://www.smconsultancy.info/",
+        "image": "https://www.smconsultancy.info/assets/logo.png",
+        "telephone": "+601129262577",
+        "email": "hello@smconsultancy.info",
+        "priceRange": "$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "261-1, Jalan Satu Krubong, Taman Satu Krubong",
+          "postalCode": "75260",
+          "addressLocality": "Melaka",
+          "addressRegion": "Melaka",
+          "addressCountry": "MY"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
